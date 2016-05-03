@@ -1,7 +1,11 @@
 ###Nova:
-#####Status life cycle: None
+#####Status life cycle:
+Resource metadata does not have a status field. Use state instead.
 
 #####State life cycle:
+- building
+- active
+- deleted
 
 #####Event life cycle:
 - compute.instance.update
@@ -15,17 +19,19 @@
 
 ###Glance
 #####Status life cycle:
-#####State life cycle 
+#####State life cycle:
+Resource metadata does not have a 'state' field.
 #####Event life cycle
--image.upload
--None+
--image.delete
+- image.upload
+- None - period sampling may not have an event type
+- image.delete
 
 ### Cinder
 #### Need to enable audits and set audit interval in configuration
 #### Need to set periodic job to run cinder-usage-audit
 ##### Status life cycle:
 ##### State life cycle:
+Resource metadata does not have a 'state' field.
 ##### Event life cycle:
 - volume.create.start
 - volume.create.end
