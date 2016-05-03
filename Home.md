@@ -19,11 +19,14 @@ Resource metadata does not have a status field. Use state instead.
 - compute.instance.exists - Can happen in the audit period in which the instance was deleted
 
 ###Glance
+
 #####Status life cycle:
 - active
 - deleted
+
 #####State life cycle:
 Resource metadata does not have a 'state' field.
+
 #####Event life cycle
 - image.upload
 - None - periodic sampling may not have an event type
