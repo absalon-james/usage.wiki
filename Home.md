@@ -31,13 +31,16 @@ Resource metadata does not have a 'state' field.
 ### Cinder
 #### Need to enable audits and set audit interval in configuration
 #### Need to set periodic job to run cinder-usage-audit
+
 ##### Status life cycle:
 - creating
 - active
 - deleting
 - deleted
+
 ##### State life cycle:
 Resource metadata does not have a 'state' field.
+
 ##### Event life cycle:
 - volume.create.start
 - volume.create.end
