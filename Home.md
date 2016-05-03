@@ -19,6 +19,8 @@ Resource metadata does not have a status field. Use state instead.
 
 ###Glance
 #####Status life cycle:
+- active
+- deleted
 #####State life cycle:
 Resource metadata does not have a 'state' field.
 #####Event life cycle
@@ -30,6 +32,10 @@ Resource metadata does not have a 'state' field.
 #### Need to enable audits and set audit interval in configuration
 #### Need to set periodic job to run cinder-usage-audit
 ##### Status life cycle:
+- creating
+- active
+- deleting
+- deleted
 ##### State life cycle:
 Resource metadata does not have a 'state' field.
 ##### Event life cycle:
