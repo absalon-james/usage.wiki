@@ -12,7 +12,7 @@ Resource metadata does not have a status field. Use state instead.
 - compute.instance.create.start
 - compute.instance.update
 - compute.instance.create.end
-- compute.instance.exists
+- compute.instance.exists - periodic sampling
 - compute.instance.delete.start
 - compute.instance.delete.end
 - compute.instance.exists - Can happen in the audit period in which the instance was deleted
@@ -23,7 +23,7 @@ Resource metadata does not have a status field. Use state instead.
 Resource metadata does not have a 'state' field.
 #####Event life cycle
 - image.upload
-- None - period sampling may not have an event type
+- None - periodic sampling may not have an event type
 - image.delete
 
 ### Cinder
@@ -35,7 +35,7 @@ Resource metadata does not have a 'state' field.
 ##### Event life cycle:
 - volume.create.start
 - volume.create.end
-- volume.exists
+- volume.exists - Periodic sampling
 - volume.delete.start
 - volume.delete.end
 - volume.exists - Can happen in the audit period in which a delete happened.
