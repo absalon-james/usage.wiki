@@ -5,6 +5,7 @@ Resource metadata does not have a status field. Use state instead.
 #####State life cycle:
 - building
 - active
+- resized
 - deleted
 
 #####Event life cycle:
